@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🇰🇷 邓老师与陈老师的五一之约 | 首尔 4.30-5.4</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'seoul-pink': '#FF6B9D',
+            'seoul-purple': '#C084FC',
+            'seoul-blue': '#60A5FA',
+            'seoul-coral': '#FB7185',
+            'seoul-mint': '#34D399',
+            'seoul-gold': '#FBBF24',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- 顶部导航 -->
+  <nav id="topNav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🇰🇷</span>
+        <span class="font-bold text-lg nav-title">首尔闺蜜行</span>
+      </div>
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium" id="navLinks">
+        <a href="#hero" class="nav-link hover:text-seoul-pink transition">首页</a>
+        <a href="#day1" class="nav-link hover:text-seoul-pink transition">Day 1</a>
+        <a href="#day2" class="nav-link hover:text-seoul-pink transition">Day 2</a>
+        <a href="#day3" class="nav-link hover:text-seoul-pink transition">Day 3</a>
+        <a href="#day4" class="nav-link hover:text-seoul-pink transition">Day 4</a>
+        <a href="#day5" class="nav-link hover:text-seoul-pink transition">Day 5</a>
+        <a href="#tips" class="nav-link hover:text-seoul-pink transition">出行贴士</a>
+      </div>
+      <button id="mobileMenuBtn" class="md:hidden text-xl"><i class="fas fa-bars"></i></button>
+    </div>
+    <!-- 移动端菜单 -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white/95 backdrop-blur-md shadow-lg">
+      <div class="px-4 py-3 flex flex-col gap-3 text-sm font-medium">
+        <a href="#hero" class="mobile-link py-2 border-b border-gray-100">🏠 首页</a>
+        <a href="#day1" class="mobile-link py-2 border-b border-gray-100">📍 Day 1</a>
+        <a href="#day2" class="mobile-link py-2 border-b border-gray-100">📍 Day 2</a>
+        <a href="#day3" class="mobile-link py-2 border-b border-gray-100">📍 Day 3</a>
+        <a href="#day4" class="mobile-link py-2 border-b border-gray-100">📍 Day 4</a>
+        <a href="#day5" class="mobile-link py-2 border-b border-gray-100">📍 Day 5</a>
+        <a href="#tips" class="mobile-link py-2">💡 出行贴士</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section id="hero" class="relative h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/cf034e1c-ade9-438e-8662-8fc86d17b92f/image_1776672554_2_1.jpg" 
+           alt="首尔全景" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60"></div>
+    </div>
+    <div class="relative z-10 text-center text-white px-4">
+      <div class="inline-block mb-4 px-4 py-1.5 bg-white/20 backdrop-blur-sm rounded-full text-sm">
+        <span class="mr-2">✈️</span>2026.4.30 - 5.4 · 闺蜜同行
+      </div>
+      <h1 class="text-5xl md:text-7xl font-bold mb-4 hero-title">
+        首尔<span class="text-seoul-pink">·</span>五一之旅
+      </h1>
+      <p class="text-xl md:text-2xl mb-2 opacity-90">서울 여행 가이드</p>
+      <p class="text-base md:text-lg opacity-80 max-w-2xl mx-auto mb-4">
+        拍照打卡 · 购物血拼 · 美食探店 · 闺蜜出片
+      </p>
+      <p class="text-sm opacity-60 mb-8">design by zhijingchen</p>
+      <a href="#day1" class="inline-flex items-center gap-2 bg-seoul-pink hover:bg-pink-600 text-white px-8 py-3 rounded-full font-medium transition-all hover:scale-105 shadow-lg">
+        <span>开始探索</span>
+        <i class="fas fa-arrow-down animate-bounce"></i>
+      </a>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-3">
+      <span class="w-2 h-2 bg-white/60 rounded-full animate-pulse"></span>
+      <span class="w-2 h-2 bg-white/60 rounded-full animate-pulse" style="animation-delay:0.3s"></span>
+      <span class="w-2 h-2 bg-white/60 rounded-full animate-pulse" style="animation-delay:0.6s"></span>
+    </div>
+  </section>
+
+  <!-- Day 1-5 行程详情 -->
+  <div id="itineraryContainer">
+    <!-- JS动态生成 -->
+  </div>
+
+  <!-- 出行贴士 -->
+  <section id="tips" class="py-12 bg-gradient-to-b from-gray-50 to-white">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="text-center mb-8">
+        <h2 class="text-2xl font-bold mb-2">✨ 出行贴士</h2>
+        <p class="text-gray-400 text-sm">让旅途更顺畅的实用小建议</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4" id="tipsContainer">
+        <!-- JS动态生成 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <div class="text-4xl mb-4">🇰🇷 ✈️ 🌸</div>
+      <h3 class="text-2xl font-bold mb-2">首尔，我们来啦！</h3>
+      <p class="text-gray-400 mb-6">서울에서 만나요! See you in Seoul!</p>
+      <div class="flex justify-center gap-4 mb-8">
+        <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">📅 4.30-5.4</span>
+        <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">👭 闺蜜同行</span>
+        <span class="px-4 py-2 bg-gray-800 rounded-full text-sm">📸 出片之旅</span>
+      </div>
+      <p>由 <a href="https://with.woa.com/" style="color: #8A2BE2;" target="_blank">With</a> 通过自然语言生成</p>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button id="backToTop" class="fixed bottom-6 right-6 w-12 h-12 bg-seoul-pink text-white rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all hover:scale-110 z-50">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
